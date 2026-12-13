@@ -1,4 +1,5 @@
 Welcome to the ecommerce-ops-intelligence wiki!
+NOT READY FOR INDUSTRIAL USE,still in testing phase
 # E-Commerce Operations Intelligence & Decision Support Suite
 
 Welcome to the official documentation for **`ecommerce-ops-intelligence`**—an enterprise-grade **Django 5** operational analytics, inventory governance, schema-validated data exchange, and read-only AI decision-support platform.
