@@ -1,12 +1,16 @@
-Welcome to the ecommerce-ops-intelligence wiki!
-## **NOT READY FOR INDUSTRIAL USE,still in testing phase**
 # E-Commerce Operations Intelligence & Decision Support Suite
 
-Welcome to the official documentation for **`ecommerce-ops-intelligence`**—an enterprise-grade **Django 5** operational analytics, inventory governance, schema-validated data exchange, and read-only AI decision-support platform.
+**Project Status: Development and Testing — Not Ready for Industrial or Production Use**
 
-Designed with a high-contrast dark-navy/cyan SaaS aesthetic, strict non-PII compliance, and atomic concurrency controls, this system gives operations teams real-time visibility into revenue, unit economics, warehouse stock risks, order SLAs, and customer cohorts without exposing sensitive personal data.
+Welcome to the official documentation of `ecommerce-ops-intelligence`.
 
----
+An operational analytics and decision-support platform built with Django, designed to help e-commerce businesses monitor sales performance, profitability, inventory health, order fulfilment, returns, and customer activity.
+
+The system combines modular business operations, analytical dashboards, schema-validated data exchange, and a read-only AI Business Analyst into a unified application.
+
+Its design prioritises modularity, data integrity, operational visibility, and privacy-conscious data handling.
+
+**Current scope:** Portfolio and academic project, undergoing development, testing, and refinement.
 
 ## System Architecture & Design Philosophy
 
